@@ -24,6 +24,8 @@ check(
   '/apply redirects to the checkout page'
 );
 
+check(!/submission-count|Applications Received/.test(html + js), 'no applications counter');
+
 const ids = new Set([...html.matchAll(/\bid="([^"]+)"/g)].map(m => m[1]));
 const broken = [...html.matchAll(/href="#([^"]+)"/g)].map(m => m[1]).filter(id => !ids.has(id));
 check(broken.length === 0, `all in-page links resolve ${broken.join(', ')}`);
