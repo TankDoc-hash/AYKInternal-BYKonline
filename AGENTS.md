@@ -1,5 +1,7 @@
 # AGENTS.md
 
+> **AYKinternal copy.** This is a separate copy of the live project, deployed at https://aykinternal-bharatyogakrantionline.vercel.app. The application form has been removed from the page: every Apply button opens the TagMango checkout page. Notes below about the form, `apply.html` and the live site describe the original project. The API routes and `google-apps-script/` are kept, but the page no longer submits to them.
+
 Instructions for AI coding agents. Read this first, then:
 
 - [docs/CONTEXT.md](docs/CONTEXT.md): what the project is, how the parts connect, decisions made, known issues
@@ -16,10 +18,8 @@ Landing page and application form for Akshar Yoga Kendraa's fully funded online 
 ```bash
 npm start                      # local site and API on http://localhost:3001 (needs Node 18+)
 node --check app.js            # syntax check; run it on every .js file you change
-npm test                       # content checks; out of date, see below
+npm test                       # checks the Apply buttons and that no form is left
 ```
-
-`npm test` checks for wording from an older version of the form. As of commit `bf67a61` it gives 98 passes and 85 failures. Compare the failures before and after your change: do not add new ones, and do not change the site to satisfy an old check. Repairing it is [plan 003](docs/plans/003-refresh-tests-and-docs.md).
 
 Without a `.env` file the form cannot submit locally. If you add one from `.env.example`, use a **test** Apps Script deployment and a **test** Flow. The live values write to the real Sheet, Drive and CRM.
 

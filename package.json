@@ -5,7 +5,7 @@
   "main": "scripts/local-server.js",
   "scripts": {
     "start": "node scripts/local-server.js",
-    "test": "node scripts/test-forms.js"
+    "test": "node scripts/test-cta.js"
   },
   "keywords": [
     "akshar-yoga",

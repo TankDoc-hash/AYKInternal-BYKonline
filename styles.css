@@ -2929,3 +2929,19 @@ button {
   font-size: 0.78rem;
   color: var(--ink-500);
 }
+
+/* Highlighted Apply button (hero and closing section) */
+.btn.btn-apply-highlight,
+.hero-cta-group .btn.btn-apply-highlight {
+  padding: 19px 42px;
+  font-size: 1.02rem;
+  font-weight: 700;
+  background: linear-gradient(135deg, #E3C27C 0%, var(--gold-500) 100%);
+  color: #11271C;
+  box-shadow: 0 0 0 5px rgba(194, 155, 79, 0.2), 0 16px 34px rgba(139, 105, 40, 0.32);
+}
+
+.btn.btn-apply-highlight:hover {
+  background: linear-gradient(135deg, #EBCD8D 0%, #CDA75C 100%);
+  transform: translateY(-2px);
+}

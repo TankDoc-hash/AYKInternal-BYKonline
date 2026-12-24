@@ -1,6 +1,9 @@
 {
   "version": 2,
   "cleanUrls": true,
+  "redirects": [
+    { "source": "/apply", "destination": "https://project.aksharyogaonline.com/web/checkout/6b2a59cec0b04cdbeaad8395", "permanent": false }
+  ],
   "headers": [
     {
       "source": "/(.*)",
